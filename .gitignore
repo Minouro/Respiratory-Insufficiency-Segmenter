@@ -10,6 +10,7 @@ caches/
 *.TextGrid
 *.textgrid
 *.csv
+*.xlsx
 .DS_Store
 .vscode/
 .idea/
